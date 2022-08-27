@@ -7,3 +7,10 @@ cd docs
 sphinx-apidoc --force --output-dir source/ ../psd2pngs/ --module-first --no-toc
 ./make.bat html
 ```
+
+To upload package to PyPI,
+
+```shell
+python setup.py sdist
+twine upload dist/*.gz
+```
