@@ -14,3 +14,10 @@ To upload package to PyPI,
 python setup.py sdist
 twine upload dist/*.gz
 ```
+
+To show licenses,
+
+```shell
+pip install -U pip-licenses
+pip-licenses --order license --format markdown --output-file PackageLicenses.md -i pyinstaller -p psd_tools
+```
